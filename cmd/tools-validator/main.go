@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/vertikon/mcp-hulk/tools/validators"
+	"github.com/vertikon/mcp-live-commerce-ops/tools/validators"
 )
 
 func main() {
